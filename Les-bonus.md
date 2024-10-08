@@ -24,13 +24,12 @@ Permet au joueur d'augmenter sa vitesse de 1
 
 Permet au joueur de jeter toute les bombes par dessus les murs.
 
-#### Coup de pied /
+#### Coup de pied / Point 3000
 
 > ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
 
 Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle ( si la bombe touche un joueur alors elle explosera automatiquement )
  
- Point 3000
 #### Crâne / Point 6000
 
 > ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7)
