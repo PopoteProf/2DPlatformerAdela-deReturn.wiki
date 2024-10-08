@@ -28,7 +28,8 @@ Permet au joueur de jeter toute les bombes par dessus les murs.
 
 > ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
 
-Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle ( si la bombe touche un joueur alors elle explosera automatiquement ) 
+Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle ( si la bombe touche un joueur alors elle explosera automatiquement )
+ 
  Point 3000
 #### Crâne / Point 6000
 
