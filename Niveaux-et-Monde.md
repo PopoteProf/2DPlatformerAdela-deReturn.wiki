@@ -62,7 +62,7 @@ Item
 
 >  Des bombes tombent aléatoirement sur la cartes durant la partie.
 
-> ![image](https://github.com/user-attachments/assets/7bce908b-0f7b-43d1-9e7f-f70a896e3a31)
+> ![image](https://github.com/user-attachments/assets/84224744-dcc5-4195-9a22-227e7faee659)
 
 Nombre de bloc cassable / 60
 
