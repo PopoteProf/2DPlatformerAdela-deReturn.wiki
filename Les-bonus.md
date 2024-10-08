@@ -70,7 +70,7 @@ dsfkjmsqfjdmlqsjf
 
 Donne une vie au joueur
 
-#### Point d'interrogation
+#### Point d'interrogation / égal à celui de l'objet reçue
 
 > ![image](https://github.com/user-attachments/assets/c6d9661e-aeb4-42ad-add8-55815dc67344)
 
