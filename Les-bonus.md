@@ -16,7 +16,7 @@ Permet d'augmenter le rayon d'explosion de ses bombes par 1.
 
 > ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e)
 
-Permet au joueur d'augmenter sa vitesse de 1
+Permet au joueur d'augmenter sa vitesse de 1.
 
 #### Gant / Point 4 000
 
@@ -34,7 +34,7 @@ Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle
 
 > ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7)
 
-Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment
+Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment.
 
 ## Bonus mode campagne
 
@@ -56,7 +56,7 @@ Permet au joueur d'être invincible pendant un certain temp.
 
 > ![image](https://github.com/user-attachments/assets/1476dfbd-e541-4971-9c78-5d7d6278db16)
 
-Permet au joueur de traverser les murs
+Permet au joueur de traverser les murs.
 
 #### Passe-bombe / 700 Points
 
@@ -68,9 +68,11 @@ dsfkjmsqfjdmlqsjf
 
 > ![image](https://github.com/user-attachments/assets/b031a8b2-285a-449b-b060-de0a0dbc1160)
 
-Donne une vie au joueur
+Donne une vie au joueur.
 
 #### Point d'interrogation / égal à celui de l'objet reçue
+
+Donne un objet aléatoire.
 
 > ![image](https://github.com/user-attachments/assets/02d31227-5cf1-4ff3-84ef-b7c464961a2c)
 
@@ -78,19 +80,19 @@ Donne une vie au joueur
 
 > ![image](https://github.com/user-attachments/assets/b36f12f3-80de-428d-ae38-26be0f7466f2)
 
-Protège d'une vide
+Protège d'une vide.
 
 #### Horloge / 900 Points
 
 >  ![image](https://github.com/user-attachments/assets/db957fc7-caad-4948-b4a1-027e776e3584)
 
-Rajoute du temp sur la partie
+Rajoute du temp sur la partie.
 
 #### Flamme d'or / 1 000 Points
 
 > ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960)
 
-Met la puissance des bombes du joueur au maximum
+Met la puissance des bombes du joueur au maximum.
 
 #### Bombe rouge / 2 000 Points
 
@@ -112,7 +114,7 @@ Monte le nombre de vie du joueur au maximum ( 9 vie )
 
 ***
 
-### Objet qui donne seulement des points
+### Objet qui donne seulement des points.
 
 #### Kendama / 100 Points
 
