@@ -72,7 +72,7 @@ Donne une vie au joueur
 
 #### Point d'interrogation / égal à celui de l'objet reçue
 
-> ![image](https://github.com/user-attachments/assets/c6d9661e-aeb4-42ad-add8-55815dc67344)
+> ![image](https://github.com/user-attachments/assets/02d31227-5cf1-4ff3-84ef-b7c464961a2c)
 
 #### Cœur / 800 Points
 
