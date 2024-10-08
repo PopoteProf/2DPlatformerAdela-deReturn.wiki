@@ -30,4 +30,9 @@ Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle
 
 Permet au joueur d'augmenter sa vitesse de 1
 
+#### Crâne
+
+> ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7)
+
+
 ## Bonus mode campagne
