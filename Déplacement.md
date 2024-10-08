@@ -1,2 +1,5 @@
 ## Déplacement joueur
+
+***
+
 ## Déplacement ennemie
