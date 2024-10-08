@@ -72,9 +72,9 @@ Donne une vie au joueur.
 
 #### Point d'interrogation / égal à celui de l'objet reçue
 
-Donne un objet aléatoire.
-
 > ![image](https://github.com/user-attachments/assets/02d31227-5cf1-4ff3-84ef-b7c464961a2c)
+
+Donne un objet aléatoire.
 
 #### Cœur / 800 Points
 
