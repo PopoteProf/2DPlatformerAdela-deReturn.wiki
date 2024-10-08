@@ -1,5 +1,7 @@
 # Super Bomber man Nintendo 
 
+### Histoire
+
 Super Bomber man Nintendo est un jeu sortie le 28 Avril 1993 sur réaliser par  Hudson Soft et sortie sur la plateforme super Nintendo. 
 
 ***
