@@ -1,6 +1,6 @@
-### Monde battle mode
+## Monde battle mode
 
-#### Normal Zone
+### Normal Zone
 
 #### Description
 
