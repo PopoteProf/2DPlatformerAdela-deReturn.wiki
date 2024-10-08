@@ -117,13 +117,13 @@ Monte le nombre de vie du joueur au maximum ( 9 vie )
 
 > ![image](https://github.com/user-attachments/assets/922acaa6-f55c-4fd6-a5fb-f40984350844)
 
-> ![image](https://github.com/user-attachments/assets/32bd2830-5a4f-4834-b746-2b1c537d8de9)
-
 #### Glace / 500
+
+> ![image](https://github.com/user-attachments/assets/f6d89751-328d-4692-9186-59dc632c5a94)
 
 #### Riz / 5000 Points
 
-> ![image](https://github.com/user-attachments/assets/f6d89751-328d-4692-9186-59dc632c5a94)
+> ![image](https://github.com/user-attachments/assets/32bd2830-5a4f-4834-b746-2b1c537d8de9)
 
 #### Pomme / 8000 Points
 
