@@ -41,17 +41,74 @@ Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment
 ( les bonus du mode battle sont aussi disponible en mode campagne )
 
 #### Télécommande
+
+> ![image](https://github.com/user-attachments/assets/6caa63e5-f461-4f3d-95dc-18dea053ebcd)
+
+djhfdsfjhdfshdsflkjdhfskldhfskljdfs
+
 #### Gilet
+
+> ![image](https://github.com/user-attachments/assets/64c322d0-719b-453a-bc63-41492eb19949)
+
+Permet au joueur d'être invincible pendant un certain temp.
+
 #### Passe-Muraille
+
+> ![image](https://github.com/user-attachments/assets/1476dfbd-e541-4971-9c78-5d7d6278db16)
+
+Permet au joueur de traverser les murs
+
 #### Passe-bombe
+
+> ![image](https://github.com/user-attachments/assets/ef7ef8ce-419d-4b29-9e98-392dab9cdbdf)
+
+dsfkjmsqfjdmlqsjf
+
 #### Vie
+
+> ![image](https://github.com/user-attachments/assets/b031a8b2-285a-449b-b060-de0a0dbc1160)
+
+Donne une vie au joueur
+
 #### Point d'interrogation
+
+> ![image](https://github.com/user-attachments/assets/c6d9661e-aeb4-42ad-add8-55815dc67344)
+
 #### Cœur
+
+> ![image](https://github.com/user-attachments/assets/b36f12f3-80de-428d-ae38-26be0f7466f2)
+
+Protège d'une vide
+
 #### Horloge
+
+>  ![image](https://github.com/user-attachments/assets/db957fc7-caad-4948-b4a1-027e776e3584)
+
+Rajoute du temp sur la partie
+
 #### Flamme d'or
+
+> ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960)
+
+Met la puissance des bombes du joueur au maximum
+
 #### Bombe rouge
+
+> ![image](https://github.com/user-attachments/assets/7cca3600-02fc-4730-abe3-f4541533fc35)
+
+kdfjmlfjsmlfjsqfkjdmfjdls
+
 #### Extincteur
+
+> ![image](https://github.com/user-attachments/assets/7162924a-d188-43b0-aa55-5a4a9c3ffc08)
+
+Monte le nombre de vie du joueur au maximum ( 9 vie )
+
 #### Kendama
+
+> 
+
+
 #### Glace
 #### Riz
 #### Pomme
