@@ -18,19 +18,19 @@ Permet d'augmenter le rayon d'explosion de ses bombes par 1.
 
 Permet au joueur d'augmenter sa vitesse de 1
 
-#### Gant / Point 4000
+#### Gant / Point 4 000
 
 > ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61)
 
 Permet au joueur de jeter toute les bombes par dessus les murs.
 
-#### Coup de pied / Point 3000
+#### Coup de pied / Point 3 000
 
 > ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
 
 Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle ( si la bombe touche un joueur alors elle explosera automatiquement )
  
-#### Crâne / Point 6000
+#### Crâne / Point 6 000
 
 > ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7)
 
