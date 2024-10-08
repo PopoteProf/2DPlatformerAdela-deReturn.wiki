@@ -4,8 +4,7 @@
 
 #### Description
 
-*  Juste une carte avec des brique de pierre sans pièges.
-
+> Juste une carte avec des brique de pierre sans pièges.
 
 > ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
 
