@@ -44,7 +44,7 @@ Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment.
 
 > ![image](https://github.com/user-attachments/assets/6caa63e5-f461-4f3d-95dc-18dea053ebcd)
 
-djhfdsfjhdfshdsflkjdhfskldhfskljdfs
+Permet de déclencher une bombe à distance.
 
 #### Gilet / 500 Points
 
@@ -62,7 +62,7 @@ Permet au joueur de traverser les murs.
 
 > ![image](https://github.com/user-attachments/assets/ef7ef8ce-419d-4b29-9e98-392dab9cdbdf)
 
-dsfkjmsqfjdmlqsjf
+Permet de passer au travers des bombes.
 
 #### Vie / 600 Points
 
@@ -98,7 +98,7 @@ Met la puissance des bombes du joueur au maximum.
 
 > ![image](https://github.com/user-attachments/assets/7cca3600-02fc-4730-abe3-f4541533fc35)
 
-kdfjmlfjsmlfjsqfkjdmfjdls
+Permet à l'explosion de la bombe de créer une propagation de feu sur les obstacle qui sont collé.
 
 #### Extincteur / 9 000 Points
 
