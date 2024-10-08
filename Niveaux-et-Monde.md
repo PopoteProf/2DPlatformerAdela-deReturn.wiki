@@ -46,7 +46,7 @@ Item
 
 > ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e) / 2
 
-> ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960)
+> ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960) / 2
 
 > ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1) / 3
 
