@@ -104,7 +104,7 @@ kdfjmlfjsmlfjsqfkjdmfjdls
 
 Monte le nombre de vie du joueur au maximum ( 9 vie )
 
-#### Glace
+#### Cornet de glace
 
 > ![image](https://github.com/user-attachments/assets/714a34d8-8d59-47c9-8c3f-3ce0aef08364)
 
@@ -113,28 +113,26 @@ Monte le nombre de vie du joueur au maximum ( 9 vie )
 ***
 ### Objet qui donne seulement des points
 
-#### Kendama
+#### Kendama / 100 Points
 
-> 
+> ![image](https://github.com/user-attachments/assets/922acaa6-f55c-4fd6-a5fb-f40984350844)
 
-#### Riz
+> ![image](https://github.com/user-attachments/assets/32bd2830-5a4f-4834-b746-2b1c537d8de9)
 
-> 
+#### Glace / 500
 
+#### Riz / 5000 Points
 
-#### Pomme
+> ![image](https://github.com/user-attachments/assets/f6d89751-328d-4692-9186-59dc632c5a94)
 
-> 
+#### Pomme / 8000 Points
 
+> ![image](https://github.com/user-attachments/assets/a801080b-d318-4d93-8c62-b5f97761d915)
 
-#### Cornet de glace
+#### gâteau / 990 000 Points
 
-> 
+> ![image](https://github.com/user-attachments/assets/b2b9f4c3-e308-4212-9d35-06e62e359227)
 
-
-#### gâteau
-
-> 
 
 
 
