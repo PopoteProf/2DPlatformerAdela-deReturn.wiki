@@ -104,16 +104,40 @@ kdfjmlfjsmlfjsqfkjdmfjdls
 
 Monte le nombre de vie du joueur au maximum ( 9 vie )
 
+#### Glace
+
+> ![image](https://github.com/user-attachments/assets/714a34d8-8d59-47c9-8c3f-3ce0aef08364)
+
+
+Monte le nombre de vie du joueur au maximum ( 9 vie )
+***
+### Objet qui donne seulement des points
+
 #### Kendama
 
 > 
 
-
-#### Glace
 #### Riz
+
+> 
+
+
 #### Pomme
+
+> 
+
+
 #### Cornet de glace
+
+> 
+
+
 #### gâteau
+
+> 
+
+
+
 
 
 
