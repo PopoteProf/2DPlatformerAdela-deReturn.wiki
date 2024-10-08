@@ -40,31 +40,31 @@ Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment
 
 ( les bonus du mode battle sont aussi disponible en mode campagne )
 
-#### Télécommande
+#### Télécommande / 300 Points
 
 > ![image](https://github.com/user-attachments/assets/6caa63e5-f461-4f3d-95dc-18dea053ebcd)
 
 djhfdsfjhdfshdsflkjdhfskldhfskljdfs
 
-#### Gilet
+#### Gilet / 500 Points
 
 > ![image](https://github.com/user-attachments/assets/64c322d0-719b-453a-bc63-41492eb19949)
 
 Permet au joueur d'être invincible pendant un certain temp.
 
-#### Passe-Muraille
+#### Passe-Muraille / 800 Points
 
 > ![image](https://github.com/user-attachments/assets/1476dfbd-e541-4971-9c78-5d7d6278db16)
 
 Permet au joueur de traverser les murs
 
-#### Passe-bombe
+#### Passe-bombe / 700 Points
 
 > ![image](https://github.com/user-attachments/assets/ef7ef8ce-419d-4b29-9e98-392dab9cdbdf)
 
 dsfkjmsqfjdmlqsjf
 
-#### Vie
+#### Vie / 600 Points
 
 > ![image](https://github.com/user-attachments/assets/b031a8b2-285a-449b-b060-de0a0dbc1160)
 
@@ -74,43 +74,44 @@ Donne une vie au joueur
 
 > ![image](https://github.com/user-attachments/assets/c6d9661e-aeb4-42ad-add8-55815dc67344)
 
-#### Cœur
+#### Cœur / 800 Points
 
 > ![image](https://github.com/user-attachments/assets/b36f12f3-80de-428d-ae38-26be0f7466f2)
 
 Protège d'une vide
 
-#### Horloge
+#### Horloge / 900 Points
 
 >  ![image](https://github.com/user-attachments/assets/db957fc7-caad-4948-b4a1-027e776e3584)
 
 Rajoute du temp sur la partie
 
-#### Flamme d'or
+#### Flamme d'or / 1 000 Points
 
 > ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960)
 
 Met la puissance des bombes du joueur au maximum
 
-#### Bombe rouge
+#### Bombe rouge / 2 000 Points
 
 > ![image](https://github.com/user-attachments/assets/7cca3600-02fc-4730-abe3-f4541533fc35)
 
 kdfjmlfjsmlfjsqfkjdmfjdls
 
-#### Extincteur
+#### Extincteur / 9 000 Points
 
 > ![image](https://github.com/user-attachments/assets/7162924a-d188-43b0-aa55-5a4a9c3ffc08)
 
 Monte le nombre de vie du joueur au maximum ( 9 vie )
 
-#### Cornet de glace
+#### Cornet de glace / 50 000 Points
 
 > ![image](https://github.com/user-attachments/assets/714a34d8-8d59-47c9-8c3f-3ce0aef08364)
 
-
 Monte le nombre de vie du joueur au maximum ( 9 vie )
+
 ***
+
 ### Objet qui donne seulement des points
 
 #### Kendama / 100 Points
@@ -121,11 +122,11 @@ Monte le nombre de vie du joueur au maximum ( 9 vie )
 
 > ![image](https://github.com/user-attachments/assets/f6d89751-328d-4692-9186-59dc632c5a94)
 
-#### Riz / 5000 Points
+#### Riz / 5 000 Points
 
 > ![image](https://github.com/user-attachments/assets/32bd2830-5a4f-4834-b746-2b1c537d8de9)
 
-#### Pomme / 8000 Points
+#### Pomme / 8 000 Points
 
 > ![image](https://github.com/user-attachments/assets/a801080b-d318-4d93-8c62-b5f97761d915)
 
