@@ -7,6 +7,9 @@
 ## Attaque
 
 ### 1.0 Attaque du joueur
+Le joueur peut se déplacer en deux dimension, droite, gauche, haut et bas.
+
+
 ### 1.1 Attaque des ennemies
 
 ## Niveaux et Monde
