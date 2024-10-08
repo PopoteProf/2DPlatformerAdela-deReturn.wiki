@@ -8,7 +8,7 @@
 
 > ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
 
-Nombre de bloc / 80
+Nombre de bloc cassable / 80
 
 Item
 
@@ -28,5 +28,34 @@ Item
 
 ***
 
+### Western Zone
+
+#### Description
+
+>  Tous les joueurs commencent chaque match au milieu de cette scène, dos à dos. Il n'y a pas de pièges dans cette scène, et il y a moins d'objets que dans la Zone Normale.
+
+> ![image](https://github.com/user-attachments/assets/7bce908b-0f7b-43d1-9e7f-f70a896e3a31)
+
+Nombre de bloc cassable / 65
+
+Item
+
+> ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 4
+
+> ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 3
+
+> ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e) / 2
+
+> ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960)
+
+> ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1) / 3
+
+> ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) / 3
+
+> ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7) / 1
+
+
+
+***
 
 ### Monde Campagne
