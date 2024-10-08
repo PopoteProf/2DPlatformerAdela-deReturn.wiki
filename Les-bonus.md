@@ -34,5 +34,6 @@ Permet au joueur d'augmenter sa vitesse de 1
 
 > ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7)
 
+Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment
 
 ## Bonus mode campagne
