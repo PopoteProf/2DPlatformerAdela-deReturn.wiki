@@ -24,12 +24,10 @@ Permet au joueur de jeter toute les bombes par dessus les murs.
 
 Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle ( si la bombe touche un joueur alors elle explosera automatiquement ) 
 
+#### Patin à roulettes 
 
-> 
+> ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e)
 
-
-
-
-***
+Permet au joueur d'augmenter sa vitesse de 1
 
 ## Bonus mode campagne
