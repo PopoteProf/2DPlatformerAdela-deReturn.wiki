@@ -1,10 +1,20 @@
 ### Déplacement joueur
 
-Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement grâce au joystick gauche de la manette.  
+> Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement grâce au joystick gauche de la manette.  
 
 ### Attaque possible
 
-Le joueur peut poser des bombes à l'aide de la touche _**B**_, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
+#### Poser une bombe
+> Le joueur peut poser des bombes à l'aide de la touche _**A**_.
+
+#### Pousser une bombe
+> Si il possède le bonus coup de pied, alors il pourra pousser les bombes dans la direction ou le personnage avance. Les mur alors elle explosera immédiatement.
+
+#### Lancer une bombe
+> Si il possède le bonus gant, alors le joueur pourra cliquer sur _**X**_ et le personnage jettera la bombe par dessus le ou les mur. Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre coter.
+
+![image](https://github.com/user-attachments/assets/f08833b6-b3e4-4f40-8743-461a2e5ed03f)
+
 
 ### Les statistiques du personnage
 
