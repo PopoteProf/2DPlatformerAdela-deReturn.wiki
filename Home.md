@@ -1,4 +1,4 @@
-# Super Bomber man Nintendo jin
+# Super Bomber man Nintendo
 
 ![image](https://github.com/user-attachments/assets/6496e4f0-46be-43d3-9a72-253606f26740)
 
