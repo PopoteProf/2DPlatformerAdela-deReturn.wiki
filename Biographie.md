@@ -9,6 +9,7 @@ Super Bomber man Nintendo est un jeu sortie le 28 Avril 1993 sur réaliser par  
 ###  Type de jeu
 * Jeu d'action
 * Jeu de stratégie 
+* Jeu multijoueur Local
 
 ***
 
