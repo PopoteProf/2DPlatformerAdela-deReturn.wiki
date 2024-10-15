@@ -233,7 +233,7 @@ Item / 21
 
 #### Description
 
-> Juste une carte avec des brique de pierre sans pièges.
+> Il fait tout noir, et des spot lumineux éclaire la carte de façon aléatoir.
 
 > ![image](https://github.com/user-attachments/assets/cadd8ed2-dc31-4d51-8588-a6160f2c9174)
 
@@ -263,7 +263,7 @@ Item / 25
 
 #### Description
 
-> Juste une carte avec des brique de pierre sans pièges.
+> Aucun bonus trouvable dans la partie hors, les joueur on tout les bonus au maximum des le début de la partie. 
 
 > ![image](https://github.com/user-attachments/assets/17ca7985-d650-4a8d-8049-5b9a15b4a77e)
 
@@ -279,7 +279,7 @@ Item / 0
 
 #### Description
 
-> Juste une carte avec des brique de pierre sans pièges.
+> Lorsqu'un joueur rentre dans un trou, il se téléporte dans un endroit aléatoire dans la carte.
 
 > ![image](https://github.com/user-attachments/assets/daece8d0-a1ca-4130-9588-2832b3c99544)
 
@@ -302,7 +302,7 @@ Item / 7
 
 #### Description
 
-> Juste une carte avec des brique de pierre sans pièges.
+> Aucun piège dans la carte, mais les joueur on une vitesse de niveaux maximum voir plus rapide.
 
 > ![image](https://github.com/user-attachments/assets/0ea181ca-5ada-4b91-a5e6-ff161208f401)
 
