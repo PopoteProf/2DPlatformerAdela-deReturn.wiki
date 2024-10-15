@@ -23,15 +23,15 @@
 
 > Maximum / ∞
 
-*  Puissance des bombes
+*  Puissance des bombes ( portée )
 
-> Minimum vertical / 3
+> Minimum vertical / 3 cases
 
-> Minimum horizontal / 3
+> Minimum horizontal / 3 cases
 
-> Maximum Vertical / 11
+> Maximum Vertical / 11 cases
 
-> Maximum horizontal / 13
+> Maximum horizontal / 13 cases
 
 *  Vitesse du joueur
 
