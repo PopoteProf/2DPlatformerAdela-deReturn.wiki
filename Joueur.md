@@ -13,12 +13,12 @@ Le joueur peut poser des bombes à l'aide de la touche B, il pourra pousser ou j
 
 > Maximum / ∞
 
-* Puissance des bombes
+> Puissance des bombes
 
-* Minimum vertical / 3
+> Minimum vertical / 3
 
-* Minimum horizontal / 3
+> Minimum horizontal / 3
 
-* Maximum Vertical / 11
+> Maximum Vertical / 11
 
 * Maximum horizontal / 13
