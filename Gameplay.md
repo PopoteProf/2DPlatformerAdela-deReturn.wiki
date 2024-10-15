@@ -1,6 +1,6 @@
 ### Déplacement joueur
 
-> Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement grâce au joystick gauche de la manette.  
+> Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement à l'aide des flèches de la manette.  
 
 ### Attaque possible
 
