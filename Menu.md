@@ -12,11 +12,11 @@
 
 Permet de lancé une partie en mode battle, Vous pouvez lancer des partie avec des vrai joueur ou des ordinateur.
 
-Pour ajouter un joueur, il sufis de mettre comme option pour le joueur _**MAN**_
+Pour ajouter un joueur, il sufis de mettre comme option pour le joueur _**MAN**_.
 
-Pour mettre un ordinateur mettre l'option pour le joueur _**COM**_
+Pour mettre un ordinateur mettre l'option pour le joueur _**COM**_.
 
-Pour ne mettre ni joueur ni ordinateur mettre l'option de joueur _**OFF**_
+Pour ne mettre ni joueur ni ordinateur mettre l'option de joueur _**OFF**_.
 
 ![image](https://github.com/user-attachments/assets/408924aa-022c-4204-94c0-ebc11157cbeb)
 
@@ -24,6 +24,15 @@ Pour ne mettre ni joueur ni ordinateur mettre l'option de joueur _**OFF**_
 
 ![image](https://github.com/user-attachments/assets/94121014-08a8-4bff-9e85-48d7065e890d)
 
+Vous pouvez modifiez la difficulté des ordinateur dans _**COM LEVEL**_.
 
+![image](https://github.com/user-attachments/assets/0564505e-e0d1-44be-9c7f-8255bb608567)
 
+Dans le menu en bas, vous pouvez choisir le nombre de manche à gagner pour gagner la partie.
+
+![image](https://github.com/user-attachments/assets/c9dddccb-2eb9-4935-af23-9e4526fc1422)
+
+Dans stage, vous pouvez choisir la carte ou vous allez jouer.
+
+![image](https://github.com/user-attachments/assets/c02bea03-f46b-43dd-b331-9979fe07da6f)
 
