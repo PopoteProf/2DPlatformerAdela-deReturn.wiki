@@ -153,7 +153,7 @@ Item / 19
 
 #### Description
 
-> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+> Des tuyaux son sur la carte, vous pouvez y rentrer pour aller de l'autre coter.
 
 > ![image](https://github.com/user-attachments/assets/45e537be-77bf-431f-a7b3-d23c7a7f9c93)
 
@@ -179,7 +179,7 @@ Item / 20
 
 #### Description
 
-> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+> Les bonus sont autour de la carte, dépêcher vous d'allez les récupérer car se sont les seul bonus de la partie.
 
 > ![image](https://github.com/user-attachments/assets/66cf118e-7511-4f56-91fc-726781916129)
 
@@ -205,7 +205,7 @@ Item / 22
 
 #### Description
 
-> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+> Des fleur peuvent se mettre à manger, ne leur passer pas dessus pendant leur repas.
 
 > ![image](https://github.com/user-attachments/assets/2536f0be-3910-441d-8321-0f4b58f87831)
 
