@@ -1,6 +1,6 @@
 ## Attaque joueur
 
-La seul attaque que les joueurs puissent faire est de poser des bombes hors, il est possible de joueur avec ces bombes lorsque certaine bonus on était pris pas le joueur.
+La seul attaque que les joueurs puissent faire est de poser des bombes. Hors, il est possible au joueur d'utiliser les bombes de manière différentes avec certaine bonus si ils ont étaient pris pas le joueur.
 
 ***
 
