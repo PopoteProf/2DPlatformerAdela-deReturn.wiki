@@ -39,4 +39,4 @@
 
 > Vitesse maximum / ∞
 
-[Bonus](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Les-bonus)
+[Les bonus](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Les-bonus)
