@@ -275,19 +275,19 @@ Item / 0
 
 ***
 
-### Normal Zone
+### Warp Zone
 
 #### Description
 
 > Juste une carte avec des brique de pierre sans pièges.
 
-> ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
+> ![image](https://github.com/user-attachments/assets/daece8d0-a1ca-4130-9588-2832b3c99544)
 
-Nombre de bloc cassable / 80
+Nombre de bloc cassable / 50
 
-Taux de drop / 28%
+Taux de drop / 19%
 
-Item / 23
+Item / 7
 
 > ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 2
 
@@ -304,13 +304,13 @@ Item / 23
 
 > Juste une carte avec des brique de pierre sans pièges.
 
-> ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
+> ![image](https://github.com/user-attachments/assets/0ea181ca-5ada-4b91-a5e6-ff161208f401)
 
 Nombre de bloc cassable / 80
 
-Taux de drop / 28%
+Taux de drop / 16%
 
-Item / 23
+Item / 21
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 5
 
