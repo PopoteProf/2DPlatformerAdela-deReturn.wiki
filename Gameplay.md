@@ -38,3 +38,5 @@
 > Vitesse minimum / indéfini 
 
 > Vitesse maximum / ∞
+
+[Bonus](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Les-bonus)
