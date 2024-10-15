@@ -1,3 +1,11 @@
+## Information
+
+Taille des cartes
+
+> Toute les carte du jeu font du 13X11 blocs soit un total de 143 bloc.
+
+> Chaque carte ne possède pas le même nombre de blocs, ni le même nombre de bonus. Chaque carte est unique et propose un gameplay différent de la map précédente.
+
 ## Monde battle mode
 
 ### Normal Zone
