@@ -4,7 +4,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ### attaque possible
 
-Le joueur peut poser des bombes à l'aide de la touche B, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
+Le joueur peut poser des bombes à l'aide de la touche **B**, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
 
 ### Les statistiques du joueur
 
