@@ -2,7 +2,7 @@
 
 ### Normal Zone
 
-### Description
+Description
 
 > Juste une carte avec des brique de pierre sans pièges.
 
