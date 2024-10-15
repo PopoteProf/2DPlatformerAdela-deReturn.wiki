@@ -6,4 +6,4 @@ Le mode campagne est le cœur de super bomberman. Le but aller jusqu'au monde fi
 
 ## Battle mode
 
-Le battle mode est un mode de jeu multijoueur en local, le but est de tuer ses adversaire et gagner la partie. Il y a à disposition 12 carte différente avec un gameplay qui leur est propre.
+Le battle mode est un mode de jeu multijoueur en local, le but est de tuer ses adversaire et gagner la partie. Il y a à disposition 12 carte différente avec un gameplay qui leur est propre. Chaque joueur possède une seul vie. Si les joueurs ne se tu pas au temp impartie, alors la carte deviendra de plus en plus petite.  
