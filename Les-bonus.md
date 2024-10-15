@@ -1,5 +1,7 @@
 ## Bonus mode Battle 
   
+Pour obtenir des bonus dans une partie, il suffit simplement de détruire des éléments du décors. Chaque carte possède un nombre de bonus défini.
+
 ### Mode battle
 
 #### Bombe / Point 10
