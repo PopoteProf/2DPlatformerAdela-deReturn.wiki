@@ -22,3 +22,5 @@ Le joueur peut poser des bombes à l'aide de la touche B, il pourra pousser ou j
 > Maximum Vertical / 11
 
 > Maximum horizontal / 13
+
+*  Vitesse du joueur
