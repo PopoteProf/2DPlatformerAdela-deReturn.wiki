@@ -11,7 +11,9 @@
 > Si il possède le bonus coup de pied, alors il pourra pousser les bombes dans la direction ou le personnage avance. Les mur alors elle explosera immédiatement.
 
 #### Lancer une bombe
-> Si il possède le bonus gant ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) , alors le joueur pourra cliquer sur _**Y**_ et le personnage jettera la bombe par dessus le ou les mur. Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre coter.
+ ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) 
+
+> Si il possède le bonus gant, alors le joueur pourra cliquer sur _**Y**_ et le personnage jettera la bombe par dessus le ou les mur. Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre coter.
 
 ![image](https://github.com/user-attachments/assets/f08833b6-b3e4-4f40-8743-461a2e5ed03f)
 
