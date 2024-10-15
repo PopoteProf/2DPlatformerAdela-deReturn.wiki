@@ -8,6 +8,8 @@
 > Le joueur peut poser des bombes à l'aide de la touche _**A**_.
 
 #### Pousser une bombe
+![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
+
 > Si il possède le bonus coup de pied, alors il pourra pousser les bombes dans la direction ou le personnage avance. Les mur alors elle explosera immédiatement.
 
 #### Lancer une bombe
