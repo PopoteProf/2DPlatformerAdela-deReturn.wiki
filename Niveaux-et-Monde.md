@@ -12,7 +12,7 @@ Nombre de bloc cassable / 80
 
 Taux de drop / 28%
 
-Item
+Item / 23
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 7
 
@@ -43,7 +43,7 @@ Nombre de bloc cassable / 65
 
 Taux de drop / 27%
 
-Item
+Item / 18
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 4
 
@@ -75,7 +75,7 @@ Nombre de bloc cassable / 60
 
 Taux de drop / 31%
 
-Item
+Item / 19
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 3
 
@@ -105,7 +105,7 @@ Nombre de bloc cassable / 55
 
 Taux de drop / 34%
 
-Item
+Item / 19
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 4
 
@@ -134,7 +134,7 @@ Nombre de bloc cassable / 55
 
 Taux de drop / 34%
 
-Item
+Item / 19
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 5
 
@@ -149,7 +149,7 @@ Item
 
 ***
 
-### Belt Zone
+### Tunnel Zone
 
 #### Description
 
@@ -161,7 +161,7 @@ Nombre de bloc cassable / 50
 
 Taux de drop / 40%
 
-Item
+Item / 20
 
 > ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 7
 
@@ -172,4 +172,30 @@ Item
 > ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1) / 3
 
 > ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) / 2
+
+***
+
+### Duel Zone
+
+#### Description
+
+> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+
+> ![image](https://github.com/user-attachments/assets/66cf118e-7511-4f56-91fc-726781916129)
+
+Nombre de bloc cassable / 28
+
+Taux de drop / 0%
+
+Item / 22
+
+> ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 12
+
+> ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 4
+
+>  ![image](https://github.com/user-attachments/assets/a860da57-b53a-47e0-b51c-80425debd960) / 2
+
+> ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e) / 2
+
+> ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1) / 2
 ### Monde Campagne
