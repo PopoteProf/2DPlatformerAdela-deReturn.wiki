@@ -8,7 +8,7 @@ Taille des cartes
 
 ## Monde battle mode
 
-### Normal Zone
+### 1 Normal Zone 
 
 Description
 
@@ -39,7 +39,7 @@ Item / 23
 ***
 
 
-### Western Zone
+### 2 Western Zone
 
 Description
 
@@ -71,7 +71,7 @@ Item / 18
 ***
 
 
-### Bomb Zone
+### 3 Bomb Zone
 
 Description
 
@@ -101,7 +101,7 @@ Item / 19
 ***
 
 
-### Jump Zone
+### 4 Jump Zone
 
 Description
 
@@ -130,7 +130,7 @@ Item / 19
 ***
 
 
-### Belt Zone
+### 5 Belt Zone
 
 Description
 
@@ -157,7 +157,7 @@ Item / 19
 
 ***
 
-### Tunnel Zone
+### 6 Tunnel Zone
 
 Description
 
@@ -183,7 +183,7 @@ Item / 20
 
 ***
 
-### Duel Zone
+### 7 Duel Zone
 
 Description
 
@@ -209,7 +209,7 @@ Item / 22
 
 ***
 
-### Flower Zone
+### 8 Flower Zone
 
 Description
 
@@ -237,7 +237,7 @@ Item / 21
 
 > ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7) / 2
 
-### Light Zone
+### 9 Light Zone
 
 Description
 
@@ -267,7 +267,7 @@ Item / 25
 
 ***
 
-### Power Zone
+### 10 Power Zone
 
 Description
 
@@ -283,7 +283,7 @@ Item / 0
 
 ***
 
-### Warp Zone
+### 11 Warp Zone
 
 Description
 
@@ -306,7 +306,7 @@ Item / 7
 
 ***
 
-### Speed Zone
+### 12 Speed Zone
 
 Description
 
