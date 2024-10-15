@@ -6,7 +6,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 Le joueur peut poser des bombes à l'aide de la touche _**B**_, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
 
-### Les statistiques du joueur
+### Les statistiques du personnage
 
 * Nombre de bombe
 > Minimum / 1
