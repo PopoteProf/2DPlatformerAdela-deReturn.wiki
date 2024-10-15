@@ -33,7 +33,7 @@ Item / 23
 
 ### Western Zone
 
-#### Description
+Description
 
 >  Tous les joueurs commencent chaque match au milieu de cette scène, dos à dos. Il n'y a pas de pièges dans cette scène, et il y a moins d'objets que dans la Zone Normale.
 
@@ -65,7 +65,7 @@ Item / 18
 
 ### Bomb Zone
 
-#### Description
+Description
 
 >  Des bombes tombent aléatoirement sur la cartes durant la partie.
 
@@ -95,7 +95,7 @@ Item / 19
 
 ### Jump Zone
 
-#### Description
+Description
 
 >  Des trampoline sont poser sur la carte, si vous passer dessus vous atterrissez dans un endroit aléatoire proche de la zone. 
 
@@ -124,7 +124,7 @@ Item / 19
 
 ### Belt Zone
 
-#### Description
+Description
 
 > Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
 
@@ -151,7 +151,7 @@ Item / 19
 
 ### Tunnel Zone
 
-#### Description
+Description
 
 > Des tuyaux son sur la carte, vous pouvez y rentrer pour aller de l'autre coter.
 
@@ -177,7 +177,7 @@ Item / 20
 
 ### Duel Zone
 
-#### Description
+Description
 
 > Les bonus sont autour de la carte, dépêcher vous d'allez les récupérer car se sont les seul bonus de la partie.
 
@@ -203,7 +203,7 @@ Item / 22
 
 ### Flower Zone
 
-#### Description
+Description
 
 > Des fleur peuvent se mettre à manger, ne leur passer pas dessus pendant leur repas.
 
@@ -231,7 +231,7 @@ Item / 21
 
 ### Light Zone
 
-#### Description
+Description
 
 > Il fait tout noir, et des spot lumineux éclaire la carte de façon aléatoir.
 
@@ -261,7 +261,7 @@ Item / 25
 
 ### Power Zone
 
-#### Description
+Description
 
 > Aucun bonus trouvable dans la partie hors, les joueur on tout les bonus au maximum des le début de la partie. 
 
@@ -277,7 +277,7 @@ Item / 0
 
 ### Warp Zone
 
-#### Description
+Description
 
 > Lorsqu'un joueur rentre dans un trou, il se téléporte dans un endroit aléatoire dans la carte.
 
@@ -300,7 +300,7 @@ Item / 7
 
 ### Speed Zone
 
-#### Description
+Description
 
 > Aucun piège dans la carte, mais les joueur on une vitesse de niveaux maximum voir plus rapide.
 
