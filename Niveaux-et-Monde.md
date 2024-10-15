@@ -259,5 +259,43 @@ Item / 25
 
 ***
 
+### Power Zone
+
+#### Description
+
+> Juste une carte avec des brique de pierre sans pièges.
+
+> ![image](https://github.com/user-attachments/assets/17ca7985-d650-4a8d-8049-5b9a15b4a77e)
+
+Nombre de bloc cassable / 0
+
+Taux de drop / 0%
+
+Item / 0
+
+***
+
+### Normal Zone
+
+#### Description
+
+> Juste une carte avec des brique de pierre sans pièges.
+
+> ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
+
+Nombre de bloc cassable / 80
+
+Taux de drop / 28%
+
+Item / 23
+
+> ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 2
+
+> ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) / 3
+
+> ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7) / 2
+
+
+***
 
 ### Monde Campagne
