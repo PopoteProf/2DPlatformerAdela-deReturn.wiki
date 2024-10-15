@@ -6,6 +6,10 @@
 
 > Permet de lancer le mode de jeu campagne.
 
+## Password
+
+Permet de charger une partie à l'aide d'un code.
+
 ## Battle Mode
 
 ![image](https://github.com/user-attachments/assets/3a96d96d-5e3c-4e31-b534-1a57eb47995b)
