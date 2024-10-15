@@ -10,7 +10,7 @@
 
 ![image](https://github.com/user-attachments/assets/5d8ccd59-28b4-4d27-b0ad-cf2c4a6c9c2b)
 
-Permet de charger une partie du mode campagne à l'aide d'un code.
+Permet de charger une partie du mode campagne à l'aide d'un code. Les codes s'obtient à chaque fin de niveau.
 
 ## Battle Mode
 
