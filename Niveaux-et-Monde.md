@@ -146,4 +146,30 @@ Item
 
 > ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) / 3
 
+
+***
+
+### Belt Zone
+
+#### Description
+
+> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+
+> ![image](https://github.com/user-attachments/assets/7c4b30c1-6aa3-45ca-bf85-25d7a4c49986)
+
+Nombre de bloc cassable / 55
+
+Taux de drop / 34%
+
+Item
+
+> ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 5
+
+> ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 5
+
+> ![image](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e) / 3
+
+> ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1) / 3
+
+> ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61) / 3
 ### Monde Campagne
