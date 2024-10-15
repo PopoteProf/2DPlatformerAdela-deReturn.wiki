@@ -298,4 +298,27 @@ Item / 23
 
 ***
 
+### Speed Zone
+
+#### Description
+
+> Juste une carte avec des brique de pierre sans pièges.
+
+> ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
+
+Nombre de bloc cassable / 80
+
+Taux de drop / 28%
+
+Item / 23
+
+> ![image](https://github.com/user-attachments/assets/2ff68537-9069-4826-8295-18ef02325de2) / 5
+
+> ![image](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) / 5
+
+> ![image](https://github.com/user-attachments/assets/c8c41b97-6f59-4cbc-b27f-659c5a9768b7) / 1
+
+
+***
+
 ### Monde Campagne
