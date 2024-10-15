@@ -2,7 +2,7 @@
 
 Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement grâce au joystick gauche de la manette.  
 
-### attaque possible
+### Attaque possible
 
 Le joueur peut poser des bombes à l'aide de la touche _**B**_, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
 
