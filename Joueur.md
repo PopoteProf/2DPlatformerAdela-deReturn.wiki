@@ -1,0 +1,24 @@
+### Déplacement joueur
+
+Le joueur peut se déplacer dans un environnement 2d horizontalement et verticalement grâce au joystick gauche de la manette.  
+
+### attaque possible
+
+Le joueur peut poser des bombes à l'aide de la touche B, il pourra pousser ou jeter les bombes à l'aide de cette même touche.
+
+### Les statistiques du joueur
+
+* Nombre de bombe
+> Minimum / 1
+
+> Maximum / ∞
+
+* Puissance des bombes
+
+* Minimum vertical / 3
+
+* Minimum horizontal / 3
+
+* Maximum Vertical / 11
+
+* Maximum horizontal / 13
