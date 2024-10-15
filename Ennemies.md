@@ -8,6 +8,6 @@ Vie / 2
 
 Score / 100
 
-Description
+#### Description
 
 Se déplace tout droit et change de direction lorsqu'il croise un obstacle
